@@ -18,6 +18,7 @@
 <meta property="og:locale" content="ko_KR">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"12월 마감 온라인 판로 지원사업 정리 (2026)","dateModified":"2026-12-07","inLanguage":"ko","publisher":{"@type":"Organization","name":"판로노트"}}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://resource.stibee.com/subscribe/stb_subscribe_form_style.css">
 <style>
 /* VOICE work: 정부 공고를 대신 읽어 주는 단정한 정책 브리핑지
    IDEA 공공기관 소식지의 표지 띠 + 마감 달력 + 공고 요약 카드
@@ -120,6 +121,21 @@ td.num,th.r{text-align:right}
 .pdfb b{font-weight:800}
 .pdfb .acts{display:flex;gap:8px;flex-wrap:wrap}
 .btn.o{border:1px solid var(--teal);color:light-dark(#0b5d63,#8fd0cf);background:transparent}
+.pdfb .sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 32px;align-items:center;padding-block:22px}
+#stb_subscribe{font:inherit;color:inherit}
+#stb_subscribe .stb_form{margin:0;padding:0;background:none;border:0;max-width:none;width:auto;box-shadow:none}
+#stb_subscribe fieldset{border:0;margin:0;padding:0}
+#stb_subscribe .stb_form_set_label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin:0 0 6px}
+#stb_subscribe .row{display:flex;gap:8px;flex-wrap:wrap}
+#stb_subscribe .stb_form_set_input{flex:1 1 220px;width:auto;margin:0;height:auto}
+#stb_subscribe .stb_form_submit_button{border:0;cursor:pointer;font-family:inherit;width:auto;height:auto;margin:0}
+#stb_subscribe .stb_form_policy{font-size:13.5px;color:var(--mute);margin:10px 0 0}
+#stb_subscribe .stb_form_policy label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#stb_subscribe .stb_form_policy input{width:18px;height:18px;min-height:0;padding:0}
+#stb_subscribe .stb_form_modal_open_btn{background:none;border:0;padding:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer}
+#stb_subscribe .stb_form_msg_error{color:#c2361a;font-size:13.5px}
+#stb_subscribe .stb_form_result{font-size:15px;font-weight:600;margin-top:8px}
+@media(max-width:760px){.pdfb .sub{grid-template-columns:minmax(0,1fr)}}
 footer{padding-block:28px 40px;color:var(--mute);font-size:13.5px}
 @media(max-width:960px){.grid{grid-template-columns:minmax(0,1fr)}.panel{position:static}.fx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}.fx .f:first-child{grid-column:1/-1}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.cta .in{grid-template-columns:minmax(0,1fr)}}
@@ -151,10 +167,31 @@ footer{padding-block:28px 40px;color:var(--mute);font-size:13.5px}
  </div>
 </header>
 
-<aside class="pdfb" aria-label="무료 자료">
- <div class="in">
-  <p><b>2027 상반기 온라인 판로 지원사업 캘린더 (PDF, 무료)</b><br>월별 신청 일정과 2월까지 끝낼 준비 체크리스트를 2쪽에 담았습니다.</p>
-  <div class="acts"><a class="btn a" href="https://panronote-coder.github.io/2027-calendar.pdf">PDF 무료 받기</a><a class="btn o" href="https://panronote.stibee.com">매주 새 공고 구독</a></div>
+<aside class="pdfb" aria-label="무료 구독">
+ <div class="in sub">
+  <p><b>구독하면 2027 상반기 판로 지원사업 캘린더 PDF를 드립니다</b><br>월별 신청 일정과 2월까지 끝낼 준비 체크리스트를 2쪽에 담았습니다. 이메일만 넣으면 구독 확인 메일에서 바로 받으실 수 있고, 매주 월요일 오전 7시에 새 공고가 갑니다.</p>
+  <div id="stb_subscribe">
+   <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
+    <fieldset class="stb_form_set">
+     <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
+     <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button btn a" id="stb_form_submit_button">구독하고 PDF 받기</button></div>
+     <div class="stb_form_msg_error" id="stb_email_error"></div>
+    </fieldset>
+    <div class="stb_form_policy">
+     <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
+     <div class="stb_form_msg_error" id="stb_policy_error"></div>
+     <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal">
+      <div class="stb_form_modal_body">
+       <h1 class="stb_form_modal_title">개인정보 수집 및 이용</h1>
+       <div class="stb_form_modal_text">뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</div>
+       <div class="stb_form_modal_btn"><button id="stb_form_modal_close" class="stb_form_modal_close_btn" data-modal="stb_form_policy_modal" type="button">닫기</button></div>
+      </div>
+      <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div>
+     </div>
+    </div>
+    <div class="stb_form_result" id="stb_form_result"></div>
+   </form>
+  </div>
  </div>
 </aside>
 
@@ -270,5 +307,6 @@ $("reset").addEventListener("click",()=>{st.q=st.rg=st.dl="";st.tp.clear();st.wh
 run();
 }
 </script>
+<script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
 </body>
 </html>
