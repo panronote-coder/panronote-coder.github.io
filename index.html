@@ -194,7 +194,7 @@ footer{padding-block:28px 40px;color:var(--mute);font-size:13.5px}
 
 <aside class="pdfb" id="subscribe" aria-label="무료 구독">
  <div class="in sub">
-  <p><b>구독하면 2027 상반기 판로 지원사업 캘린더 PDF를 드립니다</b><br>월별 신청 일정과 2월까지 끝낼 준비 체크리스트를 2쪽에 담았습니다. 이메일만 넣으면 구독 확인 메일에서 바로 받으실 수 있고, 매주 월요일 오전 7시에 새 공고가 갑니다.</p>
+  <p><b>마감 3일 전에 메일로 알려 드려요 + 2027 캘린더 PDF 증정</b><br>놓치기 쉬운 지원사업 마감을 3일 앞두고 메일로 알려 드리고, 매주 월요일 오전 7시에 새 공고를 보내 드립니다. 이메일만 넣으면 구독 확인 메일에서 2027 상반기 판로 지원사업 캘린더 PDF(월별 일정·준비 체크리스트)를 바로 받으실 수 있어요.</p>
   <div id="stb_subscribe">
    <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
     <fieldset class="stb_form_set">
@@ -394,6 +394,9 @@ syncDiag();
 run();
 }
 </script>
+<script>(function(){function g(n,p){if(window.gtag)gtag('event',n,p||{});}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-sub],a[href*="panronote.stibee.com"]');if(a)g('subscribe_click',{link_text:(a.textContent||'').trim().slice(0,40)});},true);
+var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');g('subscribe_submit',{valid:!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked)});},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
 </body>
 </html>
