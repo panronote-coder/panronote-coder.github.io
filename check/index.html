@@ -95,7 +95,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;paddi
   <div class="hero">
    <h1>내 쇼핑몰이 지금 받을 수 있는 지원사업, 1분이면 확인됩니다</h1>
    <p class="lead">업종·지역·업력·연매출·직원 수를 고르면, 지금 접수 중인 온라인 판로 지원사업 중 조건이 맞는 공고만 골라 보여 드립니다.</p>
-   <div class="facts"><span>회원가입 없음</span><span>입력값은 이 기기 밖으로 보내지 않음</span><span id="asof">2026년 12월 7일 공고 기준</span></div>
+   <div class="facts"><span>회원가입 없음</span><span>입력값은 이 기기 밖으로 보내지 않음</span><span id="asof"></span></div>
   </div>
  </div>
 </header>
@@ -163,13 +163,13 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;paddi
   <section id="out" aria-live="polite"></section>
 
   <section class="sub hide" id="subbox" aria-label="맞춤 알림 받기">
-   <h2>조건 맞는 새 공고, 월요일 아침에 받아 보세요</h2>
-   <p>판로노트는 1인 쇼핑몰 셀러가 신청할 만한 지원사업만 골라 매주 월요일 오전 7시에 보내는 무료 뉴스레터입니다. 구독하면 2027 상반기 판로 지원사업 캘린더 PDF도 드립니다.</p>
+   <h2>내 결과 요약 받고, 마감 3일 전 알림도 받으세요</h2>
+   <p>이메일을 넣고 구독하면 이 화면에서 <b>내 조건 맞춤 공고 요약</b>(공고별 마감일·확인할 서류 목록)을 바로 저장할 수 있습니다. 판로노트는 지원사업 마감 3일 전과 매주 월요일 오전 7시에 새 공고를 메일로 보내는 무료 뉴스레터이고, 구독 확인 메일에서 2027 상반기 캘린더 PDF도 받으실 수 있습니다.</p>
    <div id="stb_subscribe">
     <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
      <fieldset class="stb_form_set">
       <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
-      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button btn a" id="stb_form_submit_button">무료로 받기</button></div>
+      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button btn a" id="stb_form_submit_button">구독하고 요약 받기</button></div>
       <div class="stb_form_msg_error" id="stb_email_error"></div>
      </fieldset>
      <div class="stb_form_policy">
@@ -187,27 +187,45 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;paddi
      <div class="stb_form_result" id="stb_form_result"></div>
     </form>
    </div>
+   <div id="sumbox" class="hide">
+    <h3 style="margin:18px 0 6px">내 조건 맞춤 공고 요약</h3>
+    <pre id="sumtxt" style="white-space:pre-wrap;font:14.5px/1.7 inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 10px"></pre>
+    <div class="go"><button type="button" class="btn a" id="sumcopy">요약 복사</button><button type="button" class="btn w" id="sumdl" style="border:1px solid var(--line)">텍스트 파일로 저장</button></div>
+   </div>
+  </section>
+
+  <section class="hide" id="affbox" aria-label="광고 제휴 링크" style="margin-top:24px;border:1px dashed var(--line);border-radius:16px;padding:20px 22px">
+   <p style="margin:0 0 4px;font-size:13px;font-weight:700;color:var(--mute)">광고 · 제휴 링크</p>
+   <h2 style="margin:0 0 6px;font-size:19px">판로 준비에 쓰는 도구</h2>
+   <p style="margin:0 0 12px;font-size:14px;color:var(--mute)">아래 링크로 가입하거나 구매하면 판로노트가 제휴 수수료를 받을 수 있습니다. 진단 결과와는 관계없이 노출됩니다.</p>
+   <ul id="afflist" style="margin:0;padding-left:18px"></ul>
   </section>
  </div>
 </main>
 
-<footer><div class="in">이 진단은 공개된 공고 요약에 적힌 조건만으로 판단한 참고 결과이며, 선정을 보장하지 않습니다. 판로노트는 공고 정보를 정리해 알려 드릴 뿐 신청서 작성이나 제출을 대신하지 않습니다. 신청 전 기업마당(bizinfo.go.kr)이나 판판대로(fanfandaero.kr)의 공고 원문을 꼭 확인해 주세요. 입력한 답은 브라우저 안에서만 계산하며 저장하거나 전송하지 않습니다. 방문 통계를 위해 Google 애널리틱스(쿠키)를 사용하며, 결과 화면을 봤는지와 맞은 공고 수만 익명으로 집계합니다.</div></footer>
+<footer><div class="in">이 진단은 공개된 공고 요약에 적힌 조건만으로 판단한 참고 결과이며, 선정을 보장하지 않습니다. 판로노트는 공고 정보를 정리해 알려 드릴 뿐 신청서 작성이나 제출을 대신하지 않습니다. 신청 전 기업마당(bizinfo.go.kr)이나 판판대로(fanfandaero.kr)의 공고 원문을 꼭 확인해 주세요. 입력한 답은 브라우저 안에서만 계산하며 저장하거나 전송하지 않습니다. 방문 통계를 위해 Google 애널리틱스(쿠키)를 사용하며, 결과 화면을 봤는지, 맞은 공고 수, 구독 버튼을 눌렀는지만 익명으로 집계합니다. 광고·제휴 링크에는 "광고 · 제휴 링크"라고 표시합니다.</div></footer>
 
 <script>
 {
 /* 공고 데이터: 본 페이지(/) items와 같은 공고 + 진단용 조건.
    biz: 대상 업종(make/resell/import/service), sgg: 시·군·구 제한, needCh: 판매 채널 필요 여부
    amt: 공고에 적힌 금액만. 없으면 비움(추정 금액 쓰지 않음). */
-const ASOF="2026년 12월 7일 공고 기준";
+const ASOF="2026년 12월 14일 갱신 공고 기준";
 const G=[
- {n:"판판셀러 온라인쇼핑몰 통합관리시스템",o:"한국중소벤처기업유통원",end:"2026-12-27",rg:"전국",wh:["소상공인","중소기업"],biz:["make","resell"],what:"여러 쇼핑몰의 상품·주문·문의·통계를 한 화면에서 처리하는 통합관리 시스템",amt:"",tipCh2:"판매 채널이 2곳 이상이면 효과가 큽니다",how:"판판대로(fanfandaero.kr) 온라인 접수",src:"https://gendoc.ai/grants/3597",sn:"genDOC 공고 요약",chk:["소비재 완제품을 만들거나 국내 제조기업 상품을 파는지"]},
- {n:"2026년 5차 소상공인 온라인쇼핑몰 판매지원",o:"한국중소벤처기업유통원",end:"2026-12-31",rg:"전국",wh:["소상공인"],biz:["make","resell"],what:"온라인쇼핑몰 판매지원, 로컬상품관 개설·판매·마케팅",amt:"판매지원 한도 최대 600만원 (자부담 비율은 공고 PDF 확인)",how:"공고 첨부 PDF에서 확인",src:"https://thevc.kr/grants/d801de030f338fd252d14ac5",sn:"THE VC 공고 요약",chk:["대기업 제조 상품이 아닌지","대표자 세금 체납·휴폐업이 없는지"]},
- {n:"2026 소담스퀘어 in 전주 소상공인 지원 프로그램",o:"전주정보문화산업진흥원",end:"2026-12-31",rg:"전북",wh:["소상공인"],biz:["make","resell","import","service"],what:"AI 마케팅·숏폼·라이브커머스 교육, 1:1 컨설팅, 상세페이지·홍보영상 제작, 플랫폼 입점, 스튜디오",amt:"",how:"판판대로(fanfandaero.kr) 온라인 접수",src:"https://gendoc.ai/grants/3466",sn:"genDOC 공고 요약",chk:["지원 지역 범위 (공고문에만 있음)"]},
+ {n:"2026년 소상공인 온라인쇼핑몰 판매지원 (추가모집)",o:"한국중소벤처기업유통원",end:"2026-12-18",rg:"전국",wh:["소상공인"],biz:["make","resell","import"],needCh:true,what:"온라인쇼핑몰 단독딜과 소상공인 전용 기획전 (2027년 1월 진행, 150개사 내외)",amt:"사업 지원한도 180만원",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 18일 18시 마감",src:"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603041800&sprtBizTrgtYn=Y&groupNo=",sn:"판판대로 공고",chk:["판판대로 통합기업회원 가입","판매지원·로컬상품관 1~5차 선정 이력이 없는지","희망 플랫폼에 입점·상품 등록을 마쳤는지"]},
+ {n:"2026년 라이브커머스 제작·운영지원 (추가모집)",o:"한국중소벤처기업유통원",end:"2026-12-18",rg:"전국",wh:["소상공인"],biz:["make","resell","import"],what:"그립·롯데ON 라이브 방송 기획·쇼호스트·촬영·송출, 숏폼 연계 (20개사 내외)",amt:"정부지원 90% (자부담 10%와 부가세는 본인 부담)",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 18일 23시 59분 마감",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128294",sn:"기업마당 원문",chk:["2026년 같은 사업에 선정되거나 포기한 적이 없는지"]},
+ {n:"2026 상세페이지 제작 지원사업 (12월 모집)",o:"한국중소벤처기업유통원",end:"2026-12-23",rg:"전국",wh:["소상공인"],biz:["make","resell","import"],what:"상품 사진 촬영과 상세페이지 제작 (총 35개사)",amt:"",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 23일 13시 마감",src:"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603041100&sprtBizTrgtYn=Y&groupNo=",sn:"판판대로 공고",chk:["일반 소비자용(B2C) 상품인지","같은 상품으로 예전에 지원받지 않았는지","자부담 금액 (공고문)"]},
+ {n:"2026 콘텐츠 제작 지원사업 (12월 모집)",o:"한국중소벤처기업유통원",end:"2026-12-23",rg:"전국",wh:["소상공인"],biz:["make","resell","import"],what:"온라인 판매용 상품 홍보영상 등 콘텐츠 제작",amt:"본인 납부 총 52만 2천원 (자부담 26만 1천원 + 부가세)",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 23일 13시 마감",src:"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603041000&sprtBizTrgtYn=Y&groupNo=",sn:"판판대로 공고",chk:["정책자금 융자 제외 업종이 아닌지","같은 상품으로 예전에 지원받지 않았는지"]},
+ {n:"판판셀러 온라인쇼핑몰 통합관리시스템",o:"한국중소벤처기업유통원",end:"2026-12-27",rg:"전국",wh:["소상공인","중소기업"],biz:["make","resell"],what:"여러 쇼핑몰의 상품·주문·문의·통계를 한 화면에서 처리하는 통합관리 시스템",amt:"",tipCh2:"판매 채널이 2곳 이상이면 효과가 큽니다",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 27일 23시 59분 마감",src:"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202616040100&sprtBizTrgtYn=Y&groupNo=",sn:"판판대로 공고",chk:["소비재 완제품을 만들거나 국내 제조기업 상품을 파는지"]},
  {n:"종로구 소상공인 라이브커머스 지원 (재공고)",o:"서울 종로구청 지역경제과",end:"2026-12-31",rg:"서울",sgg:"종로구",wh:["소상공인"],biz:["make","resell","import","service"],what:"업체당 1회 60분 라이브방송 (쇼호스트·촬영·송출·사전교육·상품기획)",amt:"",how:"방문 또는 이메일 접수 (주소는 공고 원문)",src:"https://gendoc.ai/grants/5503",sn:"genDOC 공고 요약",chk:[]},
+ {n:"[인천] 중국 선양시 온·오프라인 입점 지원사업",o:"인천광역시 · 인천상공회의소",end:"2026-12-31",rg:"인천",wh:["소상공인","중소기업"],biz:["make"],what:"중국 온라인 플랫폼 입점·판매대행, 틱톡·콰이쇼우 마케팅, 선양 홍보관 샘플 물류비(20만원 내), 인증·법률 컨설팅",amt:"",how:"비즈오케이(bizok.incheon.go.kr) 온라인 접수",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128282",sn:"기업마당 원문",chk:["본사나 공장이 인천에 있는지","식품·화장품·생활용품 등 소비재인지","전년도 수출액 2,000만불 이하인지"]},
  {n:"울산 소상공인 온라인 판로·마케팅 지원",o:"울산광역시 소상공인 행복드림센터",end:"",rg:"울산",wh:["소상공인"],biz:["make","resell","import","service"],what:"네이버·배달의민족 등 온라인 플랫폼 홍보·광고비, 마케팅 운영비, 콘텐츠 제작비",amt:"",how:"행복드림센터 누리집 온라인 접수",src:"https://gendoc.ai/grants/5932",sn:"genDOC 공고 요약",chk:["남은 예산 (상시 접수지만 예산 소진 시 마감)"]},
  {n:"충남 공산품 온라인 판로지원 (농사랑 입점)",o:"충남경제진흥원",end:"",rg:"충남",wh:["소상공인","중소기업"],biz:["make"],what:"충남 온라인쇼핑몰 '농사랑' 입점, 상품 등록·판매, 기획전, CS 관리",amt:"",how:"농사랑 파트너스(partners.nongsarang.co.kr) 온라인 접수",src:"https://gendoc.ai/grants/3456",sn:"genDOC 공고 요약",chk:["본사나 공장이 충남에 있는지"]},
  {n:"안산시 온라인마케팅 지원 (안산e스토어 입점)",o:"경기테크노파크 · 안산시",end:"",rg:"경기",sgg:"안산시",wh:["소상공인","중소기업"],biz:["make"],needCh:true,what:"안산e스토어 입점, 스마트스토어 연동, 플레이스 등록, 할인 쿠폰, 마케팅 교육",amt:"",how:"구글폼 온라인 접수 (링크는 공고 원문)",src:"https://gendoc.ai/grants/4905",sn:"genDOC 공고 요약",chk:["스마트스토어나 홈페이지를 운영 중인지"]}
 ];
+/* 제휴 링크: 실제 제휴 계약이 있는 링크만 넣는다. 비어 있으면 섹션을 숨긴다.
+   형식 {name:"도구 이름",desc:"한 줄 설명",url:"제휴 링크",for:["make","resell","import","service"]} */
+const AFF=[];
 const SIDO=["서울","부산","대구","인천","광주","대전","울산","세종","경기","강원","충북","충남","전북","전남","경북","경남","제주"];
 const SGG={"서울":["종로구","그 외 구"],"경기":["안산시","그 외 시·군"]};
 const BIZ={make:"직접 만든 상품",resell:"국내 제품 판매",import:"해외 수입품",service:"음식·서비스 등"};
@@ -265,11 +283,23 @@ $("#q").addEventListener("submit",e=>{
   h+=`<h2 class="rh">지금 접수 중인 공고 중엔 맞는 게 없습니다</h2><div class="none"><p>${A.age==="pre"?"현재 공고는 모두 사업자 등록이 필요합니다. 2027년 1~3월에 예비창업자 대상 사업이 많이 열리니 알림을 받아 두세요.":"연말이라 열린 공고가 적습니다. 1월부터 2027년 공고가 몰려 나오니, 아래에서 알림을 받아 두시면 조건 맞는 공고를 놓치지 않습니다."}</p></div>`;
  }
  if(res.no.length)h+=`<details><summary>맞지 않은 공고 ${res.no.length}건과 이유</summary><ul>${res.no.map(x=>`<li>${esc(x.g.n)}: ${esc(x.no.join(", "))}</li>`).join("")}</ul></details>`;
- $("#out").innerHTML=h;$("#subbox").classList.remove("hide");
+ $("#out").innerHTML=h;$("#subbox").classList.remove("hide");LAST=res;$("#sumbox").classList.add("hide");aff();
  $("#out").scrollIntoView({behavior:"smooth"});
  if(window.gtag)gtag("event","diag_complete",{match_count:res.ok.length,region:A.sido});
 });
-document.getElementById("stb_form_submit_button").addEventListener("click",()=>{if(window.gtag)gtag("event","diag_subscribe_click")});
+let LAST=null;
+function summary(res){
+ const L=["[판로노트] 내 조건 맞춤 지원사업 요약 ("+ASOF+")",""];
+ if(!res.ok.length)L.push("지금 접수 중인 공고 중 조건 맞는 공고가 없습니다. 2027년 1월 새 공고를 메일로 알려 드립니다.");
+ res.ok.forEach((x,i)=>{const g=x.g;L.push((i+1)+". "+g.n+" ("+(g.end?"마감 "+(+g.end.slice(5,7))+"월 "+(+g.end.slice(8))+"일":"상시 접수")+")");if(g.amt)L.push("   - "+g.amt);L.push("   - 신청: "+g.how);x.chk.forEach(c=>L.push("   - 확인: "+c));L.push("   - 원문: "+g.src);L.push("")});
+ L.push("공고 요약 기준의 참고 결과입니다. 신청 전 공고 원문을 꼭 확인하세요. https://panronote-coder.github.io/check/");
+ return L.join("\n");
+}
+const sf=document.getElementById("stb_subscribe_form");
+sf.addEventListener("submit",()=>{const em=$("#stb_email"),pc=$("#stb_policy");const ok=!!(em&&em.value.indexOf("@")>0&&pc&&pc.checked);if(window.gtag)gtag("event","subscribe_submit",{valid:ok,page:"check"});if(ok&&LAST){$("#sumtxt").textContent=summary(LAST);$("#sumbox").classList.remove("hide");if(window.gtag)gtag("event","diag_summary_unlock")}},true);
+$("#sumcopy").addEventListener("click",()=>{navigator.clipboard&&navigator.clipboard.writeText($("#sumtxt").textContent).then(()=>{$("#sumcopy").textContent="복사됨"})});
+$("#sumdl").addEventListener("click",()=>{const b=new Blob([$("#sumtxt").textContent],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="판로노트_맞춤공고요약.txt";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+function aff(){const l=AFF.filter(a=>!a.for||a.for.includes(A.biz));if(!l.length)return;$("#afflist").innerHTML=l.map(a=>`<li><a href="${a.url}" target="_blank" rel="sponsored noopener">${esc(a.name)}</a> · ${esc(a.desc)}</li>`).join("");$("#affbox").classList.remove("hide")}
 $("#asof").textContent=ASOF;
 }
 </script>
