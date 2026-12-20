@@ -48,6 +48,8 @@ li{margin:6px 0}
 #stb_subscribe .stb_form_modal_open_btn{background:none;border:0;padding:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer}
 #stb_subscribe .stb_form_msg_error{color:#c2361a;font-size:13.5px}
 #stb_subscribe .stb_form_result{font-size:15px;font-weight:600;margin-top:8px}
+.optin{display:flex;gap:6px;align-items:flex-start;font-size:13.5px;color:var(--mute);margin-top:10px}
+.optin input{width:18px;height:18px;margin-top:2px;flex:none}
 footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 </style>
 </head>
@@ -58,7 +60,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
   <div class="hero">
    <span class="tag">출시 준비 중</span>
    <h1>지원사업 신청서, 첫 칸에서 막히셨나요?</h1>
-   <p>사업계획서를 혼자서도 끝낼 수 있게 돕는 <b>셀프 신청 키트</b>를 만들고 있어요. 출시되면 메일로 가장 먼저 알려 드릴게요.</p>
+   <p>사업계획서를 직접 쓸 때 막히는 부분을 줄여 주는 <b>셀프 신청 키트</b>를 만들고 있어요. 출시되면 메일로 한 번 알려 드릴게요.</p>
   </div>
  </div>
 </header>
@@ -67,20 +69,19 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
   <h2>출시 알림 받기</h2>
   <div class="box">
    <div id="stb_subscribe">
-    <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
-     <input type="hidden" id="stb_kit_alert" value="Y">
+    <form action="https://stibee.com/api/v1.0/lists/uf5PLduzrrE5KwcBh2SWPO92WQQIUA==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
      <fieldset class="stb_form_set">
       <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
       <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button" id="stb_form_submit_button">출시 알림 받기</button></div>
       <div class="stb_form_msg_error" id="stb_email_error"></div>
      </fieldset>
      <div class="stb_form_policy">
-      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
+      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> 출시 알림을 위한 <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
       <div class="stb_form_msg_error" id="stb_policy_error"></div>
       <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal">
        <div class="stb_form_modal_body">
         <h1 class="stb_form_modal_title">개인정보 수집 및 이용</h1>
-        <div class="stb_form_modal_text">수집 항목: 이메일 주소. 이용 목적: 셀프 신청 키트 출시 알림과 판로노트 뉴스레터(매주 월요일, 지원사업 마감 3일 전 알림 포함) 발송. 보유 기간: 구독 해지 또는 서비스 종료 시까지, 해지하면 즉시 파기합니다. 동의하지 않으실 수 있으며, 이 경우 알림을 받으실 수 없습니다.</div>
+        <div class="stb_form_modal_text">수집 항목: 이메일 주소. 이용 목적: 지원사업 셀프 신청 키트 출시 알림 발송. 보유 기간: 출시 알림 발송 후 또는 신청 취소 시 즉시 파기. 동의하지 않으실 수 있으며, 이 경우 출시 알림을 받으실 수 없습니다.</div>
         <div class="stb_form_modal_btn"><button id="stb_form_modal_close" class="stb_form_modal_close_btn" data-modal="stb_form_policy_modal" type="button">닫기</button></div>
        </div>
        <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div>
@@ -88,8 +89,9 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
      </div>
      <div class="stb_form_result" id="stb_form_result"></div>
     </form>
+    <label class="optin"><input type="checkbox" id="pn_newsletter"> <span>[선택]</span> 판로노트 주간 뉴스레터도 받을게요(매주 월요일 지원사업 정리, 마감 3일 전 알림, 2027 캘린더 PDF). 이메일 주소를 뉴스레터 발송에만 쓰고, 해지하면 즉시 파기해요. 동의하지 않아도 출시 알림은 받을 수 있어요.</label>
    </div>
-   <p class="note" style="margin:12px 0 0">신청하면 판로노트 뉴스레터도 함께 받아요(구독 확인 메일의 버튼을 눌러야 완료돼요). 메일마다 있는 수신거부 링크로 언제든 해지할 수 있어요. 지금은 결제나 구매가 없어요.</p>
+   <p class="note" style="margin:12px 0 0">신청하면 확인 메일이 가요. 메일의 버튼을 눌러야 신청이 완료돼요(뉴스레터를 함께 고르셨다면 확인 메일이 하나 더 가요). 지금은 결제나 구매가 없어요.</p>
   </div>
  </section>
  <section>
@@ -99,7 +101,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    <li><b>정산·지원금 관리 엑셀</b>: 월별 순이익 자동 계산, 신청 사업 마감 D-7 표시, 합산 한도 점검, 서류 유효기간 관리</li>
    <li><b>신청 전 체크리스트 (PDF)</b>: 자격·준비·자부담·제출 4단계 점검 항목</li>
   </ol>
-  <p class="note">구성과 가격은 출시 때 확정돼요(1만 원 이하 예정).</p>
+  <p class="note">구성과 가격은 출시 때 확정돼요(1만 원 이하 예정, 변동될 수 있어요). 출시 때 목차와 견본 1쪽을 미리 보실 수 있게 할게요.</p>
  </section>
  <section>
   <h2>이런 분께 맞아요</h2>
@@ -119,7 +121,8 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 </main>
 <footer class="in">판로노트 · 소상공인 온라인 판로 지원사업을 매주 정리해요 · <a href="https://panronote-coder.github.io/">지원사업 정리 보기</a><br>이 페이지는 방문 통계를 위해 Google 애널리틱스를 사용해요.</footer>
 <script>(function(){function g(n,p){if(window.gtag)gtag('event',n,p||{});}
-var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');g('kit_alert_submit',{valid:!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked)});},true);})();</script>
+var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');var ok=!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked),nl=document.getElementById('pn_newsletter');g('kit_alert_submit',{valid:ok,newsletter:!!(nl&&nl.checked)});
+if(ok&&nl&&nl.checked){fetch('https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(em.value.trim())}).then(function(){g('subscribe_submit',{valid:true,from:'kit'});}).catch(function(){});}},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
 </body>
 </html>
