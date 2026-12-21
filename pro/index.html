@@ -106,6 +106,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    <li>올해 판로지원 8개 사업에서 받은 정부지원금은 얼마인가요? → 8개 사업 합산 기업당 연간 600만원 한도 확인</li>
   </ol>
   <p class="note">실제 브리핑은 6~8개 사업과 공고 원문 링크를 담습니다.</p>
+  <p class="note">거래처가 직접 신청서를 쓰도록 안내하고 싶다면: 판로노트 <a href="/kit/?utm_source=pro">셀프 신청 키트 출시 알림 받기</a> (1만 원 이하 예정, 출시 전)</p>
  </div>
 </section>
 <section id="apply">
@@ -117,6 +118,8 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    <input type="text" id="org" maxlength="60" autocomplete="organization">
    <label class="f" for="kind">유형</label>
    <select id="kind"><option value="">선택해 주세요</option><option>세무사·회계 사무소</option><option>창업교육·컨설팅 업체</option><option>소상공인 뉴스레터·커뮤니티 운영</option><option>기타</option></select>
+   <label class="f" for="size">거래처(고객) 수</label>
+   <select id="size"><option value="">선택해 주세요</option><option>소 (1~20곳)</option><option>중 (21~100곳)</option><option>대 (100곳 이상)</option></select>
    <label class="f" for="field">거래처·수강생이 많은 업종 (선택)</label>
    <input type="text" id="field" maxlength="80" placeholder="예: 온라인 쇼핑몰, 음식점, 제조 소상공인">
    <label class="optin"><input type="checkbox" id="custom"> <span>(선택) 맞춤형 브리핑(사무소 로고, 거래처에 맞는 공고 선별, 월 30~50만원 예정·변동 가능)에도 관심 있어요. 지금 결제는 없습니다.</span></label>
@@ -134,14 +137,14 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
  var f=document.getElementById('pf'),e=document.getElementById('err');
  f.addEventListener('submit',function(ev){
   ev.preventDefault();
-  var org=document.getElementById('org').value.trim(),kind=document.getElementById('kind').value,field=document.getElementById('field').value.trim();
+  var org=document.getElementById('org').value.trim(),kind=document.getElementById('kind').value,field=document.getElementById('field').value.trim(),size=document.getElementById('size').value;
   if(!org){e.textContent='사무소·기관 이름을 적어 주세요.';return}
   if(!kind){e.textContent='유형을 골라 주세요.';return}
   if(!document.getElementById('agree').checked){e.textContent='브리핑 메일 수신 동의에 체크해 주세요.';return}
   e.textContent='';
   var cu=document.getElementById('custom').checked;
   if(window.gtag)gtag('event','pro_apply_click',{kind:kind,tier:cu?'custom':'standard'});
-  var body='사무소·기관 이름: '+org+'\n유형: '+kind+'\n거래처 업종: '+(field||'-')+'\n맞춤형(월 30~50만원 예정) 관심: '+(cu?'있음':'없음')+'\n\n[수신 동의] 주간 지원사업 브리핑과 관련 안내 메일을 이 주소로 받는 데 동의합니다.\n';
+  var body='사무소·기관 이름: '+org+'\n유형: '+kind+'\n거래처(고객) 수: '+(size||'-')+'\n거래처 업종: '+(field||'-')+'\n맞춤형(월 30~50만원 예정) 관심: '+(cu?'있음':'없음')+'\n\n[수신 동의] 주간 지원사업 브리핑과 관련 안내 메일을 이 주소로 받는 데 동의합니다.\n';
   location.href='mailto:panronote@gmail.com?subject='+encodeURIComponent('주간 브리핑 2주 무료 신청 - '+org)+'&body='+encodeURIComponent(body);
  });
  document.querySelectorAll('a.btn[href="#apply"]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','pro_cta_click',{step:'hero'})})});
