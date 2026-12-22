@@ -278,6 +278,7 @@ $("#q").addEventListener("submit",e=>{
   h+=`<h2 class="rh">지금 신청할 수 있는 지원사업 ${res.ok.length}건</h2><p class="rsub">${ASOF}, 지역 사업과 마감이 빠른 순입니다. ${small?"직원 수로 보면 소상공인에 해당합니다.":"직원 수로 보면 소상공인 기준을 넘어 중소기업 대상 공고만 맞습니다."}</p>`;
   h+=top.map(card).join("");
   if(more>0)h+=`<details><summary>조건 맞는 공고 ${more}건 더 보기</summary>${res.ok.slice(3).map(card).join("")}</details>`;
+  h+=`<p class="rsub" style="margin-top:14px">맞는 사업을 찾으셨다면, 사업계획서는 셀프 키트로 혼자 준비해 보세요. <a href="/kit/?utm_source=check&amp;utm_medium=web&amp;utm_campaign=kit_alert&amp;utm_content=result"><b>신청 키트 출시 알림 받기 →</b></a> (1만 원 이하 예정, 변동 가능)</p>`;
  }else{
   h+=`<h2 class="rh">지금 접수 중인 공고 중엔 맞는 게 없습니다</h2><div class="none"><p>${A.age==="pre"?"현재 공고는 모두 사업자 등록이 필요합니다. 2027년 1~3월에 예비창업자 대상 사업이 많이 열리니 알림을 받아 두세요.":"연말이라 열린 공고가 적습니다. 1월부터 2027년 공고가 몰려 나오니, 아래에서 알림을 받아 두시면 조건 맞는 공고를 놓치지 않습니다."}</p></div>`;
  }
