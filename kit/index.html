@@ -89,7 +89,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
      </div>
      <div class="stb_form_result" id="stb_form_result"></div>
     </form>
-    <label class="optin"><input type="checkbox" id="pn_newsletter"> <span>[선택]</span> 판로노트 주간 뉴스레터도 받을게요(매주 월요일 지원사업 정리, 마감 3일 전 알림, 2027 캘린더 PDF). 이메일 주소를 뉴스레터 발송에만 쓰고, 해지하면 즉시 파기해요. 동의하지 않아도 출시 알림은 받을 수 있어요.</label>
+    <label class="optin"><input type="checkbox" id="pn_newsletter"> <span>[선택]</span> 판로노트 뉴스레터도 받을게요(2주에 한 번 월요일 지원사업 정리, 마감 3일 전 알림, 2027 캘린더 PDF). 이메일 주소를 뉴스레터 발송에만 쓰고, 해지하면 즉시 파기해요. 동의하지 않아도 출시 알림은 받을 수 있어요.</label>
     <p id="pn_nl_msg" class="note" style="display:none;margin:6px 0 0">뉴스레터 신청이 처리되지 않았어요. <a href="https://panronote.stibee.com">여기에서 다시 신청</a>해 주세요.</p>
    </div>
    <p class="note" style="margin:12px 0 0">신청하면 확인 메일이 가요. 메일의 버튼을 눌러야 신청이 완료돼요(뉴스레터를 함께 고르셨다면 확인 메일이 하나 더 가요). 지금은 결제나 구매가 없어요.</p>
@@ -122,7 +122,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 </main>
 <footer class="in">판로노트 · 소상공인 온라인 판로 지원사업을 매주 정리해요 · <a href="https://panronote-coder.github.io/">지원사업 정리 보기</a><br>이 페이지는 방문 통계를 위해 Google 애널리틱스를 사용해요.</footer>
 <script>(function(){function g(n,p){if(window.gtag)gtag('event',n,p||{});}
-var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');var ok=!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked),nl=document.getElementById('pn_newsletter');g('kit_alert_submit',{valid:ok,newsletter:!!(nl&&nl.checked)});
+var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');var ok=!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked),nl=document.getElementById('pn_newsletter');g('kit_alert_submit',{valid:ok,newsletter:!!(nl&&nl.checked)});var km=location.search.match(/[?&]utm_campaign=(kit_[abc])(?:&|$)/);if(km&&ok)g('kit_alert_submit_'+km[1].slice(4),{valid:true});
 if(ok&&nl&&nl.checked){var r=document.getElementById('stb_form_result');fetch('https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(em.value.trim())}).then(function(x){return x.text().then(function(t){if(!x.ok||t.indexOf('@ERROR_MSG')!==-1)throw new Error('nl');g('subscribe_submit',{valid:true,from:'kit'});});}).catch(function(){g('kit_newsletter_fail',{});var n=document.getElementById('pn_nl_msg');if(n)n.style.display='block';});}},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
 </body>
