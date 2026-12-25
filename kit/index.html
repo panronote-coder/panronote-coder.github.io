@@ -125,5 +125,14 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');var ok=!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked),nl=document.getElementById('pn_newsletter');g('kit_alert_submit',{valid:ok,newsletter:!!(nl&&nl.checked)});var km=location.search.match(/[?&]utm_campaign=(kit_[abc])(?:&|$)/);if(km&&ok)g('kit_alert_submit_'+km[1].slice(4),{valid:true});
 if(ok&&nl&&nl.checked){var r=document.getElementById('stb_form_result');fetch('https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(em.value.trim())}).then(function(x){return x.text().then(function(t){if(!x.ok||t.indexOf('@ERROR_MSG')!==-1)throw new Error('nl');g('subscribe_submit',{valid:true,from:'kit'});});}).catch(function(){g('kit_newsletter_fail',{});var n=document.getElementById('pn_nl_msg');if(n)n.style.display='block';});}},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
+<script>/* funnel-events */
+(function(){
+ function s(n){if(window.gtag)gtag('event',n,{page:'kit'});}
+ var f=document.getElementById('stb_email');
+ if(f&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();s('form_view');}},{threshold:0.5});o.observe(f);}
+ var d=false;function st(){if(!d){d=true;s('diag_start');}}
+ if('kit'==='check'){document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',st)});var q=document.getElementById('sido');if(q)q.addEventListener('change',st);}
+})();
+</script>
 </body>
 </html>

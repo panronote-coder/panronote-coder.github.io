@@ -307,5 +307,14 @@ $("#asof").textContent=ASOF;
 }
 </script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
+<script>/* funnel-events */
+(function(){
+ function s(n){if(window.gtag)gtag('event',n,{page:'check'});}
+ var f=document.getElementById('stb_email');
+ if(f&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();s('form_view');}},{threshold:0.5});o.observe(f);}
+ var d=false;function st(){if(!d){d=true;s('diag_start');}}
+ if('check'==='check'){document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',st)});var q=document.getElementById('sido');if(q)q.addEventListener('change',st);}
+})();
+</script>
 </body>
 </html>

@@ -397,5 +397,14 @@ run();
 document.addEventListener('click',function(e){var a=e.target.closest('[data-sub],a[href*="panronote.stibee.com"]');if(a)g('subscribe_click',{link_text:(a.textContent||'').trim().slice(0,40)});},true);
 var f=document.getElementById('stb_subscribe_form');if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');g('subscribe_submit',{valid:!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked)});},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
+<script>/* funnel-events */
+(function(){
+ function s(n){if(window.gtag)gtag('event',n,{page:'home'});}
+ var f=document.getElementById('stb_email');
+ if(f&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();s('form_view');}},{threshold:0.5});o.observe(f);}
+ var d=false;function st(){if(!d){d=true;s('diag_start');}}
+ if('home'==='check'){document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',st)});var q=document.getElementById('sido');if(q)q.addEventListener('change',st);}
+})();
+</script>
 </body>
 </html>
