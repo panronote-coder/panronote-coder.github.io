@@ -15,16 +15,17 @@
 <a class="b" rel="nofollow" href="?r=fail_other">예약 실패: 다른 이유</a>
 <a class="b" rel="nofollow" href="?r=search_yes">검색에 나옴</a>
 <a class="b" rel="nofollow" href="?r=search_no">검색에 안 나옴</a>
+<a class="b" rel="nofollow" href="?r=idle">오늘 할 일 없음</a>
 <a class="b" rel="nofollow" href="?r=test">연결 시험</a>
 <script>
-var L={reserved:'예약 완료',fail_approval:'예약 실패: 승인 없음',fail_page:'예약 실패: 페이지 안 열림',fail_other:'예약 실패: 다른 이유',search_yes:'검색에 나옴',search_no:'검색에 안 나옴',test:'연결 시험'};
+var L={reserved:'예약 완료',fail_approval:'예약 실패: 승인 없음',fail_page:'예약 실패: 페이지 안 열림',fail_other:'예약 실패: 다른 이유',search_yes:'검색에 나옴',search_no:'검색에 안 나옴',test:'연결 시험',idle:'오늘 할 일 없음',done:'끝냄',dup:'같은 글이 이미 있는 것 같음',odd:'글이 이상함',ask:'물어볼 것이 있음'};
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-3W0RQJKDDB',{send_page_view:false});
-var r=new URLSearchParams(location.search).get('r');
+var q=new URLSearchParams(location.search),r=q.get('r'),j=/^b\d\d$/.test(q.get('job')||'')?q.get('job'):'';
 if(r&&Object.prototype.hasOwnProperty.call(L,r)){
   var d=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
-  gtag('event','bird_'+r,{bird_date:d,page_location:location.origin+'/naver/report/?r='+r+'&d='+d,transport_type:'beacon'});
-  document.getElementById('s').textContent='보냈습니다: '+L[r]+' ('+d+')';
+  gtag('event','bird_'+(j?j+'_':'')+r,{bird_date:d,page_location:location.origin+'/naver/report/?r='+r+(j?'&job='+j:'')+'&d='+d,transport_type:'beacon'});
+  document.getElementById('s').textContent='보냈습니다: '+(j?j+' ':'')+L[r]+' ('+d+')';
 }
 </script>
 </body></html>
