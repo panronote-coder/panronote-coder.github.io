@@ -83,6 +83,8 @@ details ul{font-size:14.5px;color:var(--mute);padding-left:18px}
 #stb_subscribe .stb_form_policy input{width:18px;height:18px;min-height:0;padding:0}
 #stb_subscribe .stb_form_modal_open_btn{background:none;border:0;padding:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer}
 #stb_subscribe .stb_form_msg_error{color:#c2361a;font-size:13.5px}
+#stb_subscribe .note2{font-size:13px;color:var(--mute);margin:6px 0 0;line-height:1.55}
+#stb_subscribe .stb_form_policy+.stb_form_submit_button{margin-top:12px}
 #stb_subscribe .stb_form_result{font-size:15px;font-weight:600;margin-top:8px}
 .hide,#stb_subscribe .blind{display:none}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;padding-block:28px 40px;margin-top:40px}
@@ -170,21 +172,24 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13.5px;paddi
     <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
      <fieldset class="stb_form_set">
       <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
-      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button btn a" id="stb_form_submit_button">구독하고 요약 받기</button></div>
+      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"></div>
       <div class="stb_form_msg_error" id="stb_email_error"></div>
      </fieldset>
      <div class="stb_form_policy">
-      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
+      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">이메일 주소 수집·이용</button><span>에 동의합니다</span></label>
+     <p class="note2">목적: 지원사업 알림 메일 발송 · 보관: 구독 해지 시 즉시 삭제 · 문의: panronote@gmail.com</p>
       <div class="stb_form_msg_error" id="stb_policy_error"></div>
       <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal">
        <div class="stb_form_modal_body">
         <h1 class="stb_form_modal_title">개인정보 수집 및 이용</h1>
-        <div class="stb_form_modal_text">뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</div>
+        <div class="stb_form_modal_text">수집 항목: 이메일 주소<br>이용 목적: 판로노트 지원사업 마감 알림과 새 공고 정리 메일 발송(다른 목적으로 쓰지 않습니다)<br>보관 기간: 서비스가 끝나거나 구독을 해지하면 즉시 파기<br>문의: panronote@gmail.com</div>
         <div class="stb_form_modal_btn"><button id="stb_form_modal_close" class="stb_form_modal_close_btn" data-modal="stb_form_policy_modal" type="button">닫기</button></div>
        </div>
        <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div>
       </div>
      </div>
+     <button type="submit" class="stb_form_submit_button btn a" id="stb_form_submit_button">구독하고 요약 받기</button>
+     <p class="note2">신청 뒤 메일함에서 확인 버튼을 한 번 눌러 주세요. 확인 메일이 안 보이면 스팸함도 봐 주세요.</p>
      <div class="stb_form_result" id="stb_form_result"></div>
     </form>
    </div>
