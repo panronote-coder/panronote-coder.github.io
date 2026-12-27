@@ -37,7 +37,7 @@ ol,ul{padding-left:1.2em;margin:0}
 li{margin:6px 0}
 .box{background:var(--soft);border-radius:14px;padding:22px}
 .note{font-size:14px;color:var(--mute)}
-#stb_subscribe{font:inherit;color:inherit}
+#stb_subscribe{font:inherit;color:inherit;border:0;padding:0;margin:0;background:none;width:auto;max-width:none}
 #stb_subscribe .stb_form{margin:0;padding:0;background:none;border:0;max-width:none;width:auto;box-shadow:none}
 #stb_subscribe fieldset{border:0;margin:0;padding:0}
 #stb_subscribe .stb_form_set_label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin:0 0 6px}
@@ -59,6 +59,10 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 .mail b.s{display:block;font-size:16px;margin-bottom:8px}
 .mail p{margin:0 0 8px}.mail ul{margin:0 0 8px}
 .hero{padding-bottom:28px}
+.gift{margin:0 0 14px;font-weight:700}
+.aft{margin:16px 0 0;font-size:15px}
+.why{margin:2px 0 14px;font-size:13px}
+#stb_subscribe .stb_form_submit_button{width:100%;min-height:50px}
 </style>
 </head>
 <body>
@@ -67,40 +71,45 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
   <div class="nav"><a href="https://panronote-coder.github.io/">판로노트</a></div>
   <div class="hero">
    <h1>지원사업 마감, 3일 전에 메일로 알려 드려요</h1>
-   <p>스마트스토어·쿠팡에서 파는 소상공인이 신청할 만한 온라인 판로 지원사업을 모아 보내요(전 지역 공통 발송). 무료이고, 언제든 끊을 수 있어요.</p>
+   <p>스마트스토어·쿠팡에서 파는 소상공인이 신청할 만한 판로 지원사업(상세페이지·홍보영상 제작, 라이브커머스, 쇼핑몰 입점 등)을 골라, 마감 3일 전에 메일로 알려 드려요. 무료이고, 언제든 끊을 수 있어요.</p>
   </div>
  </div>
 </header>
 <main class="in">
  <section>
   <div class="box">
+   <p class="gift">신청하면 2027 상반기 판로 지원사업 캘린더 PDF를 확인 메일로 보내 드려요.</p>
    <div id="stb_subscribe">
     <form action="https://stibee.com/api/v1.0/lists/Z_wQ_UmE5PlY-7YX5iZB_PY8feglXQ==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
     <fieldset class="stb_form_set">
      <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
-     <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button " id="stb_form_submit_button">마감 알림 받기</button></div>
+     <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"></div>
      <div class="stb_form_msg_error" id="stb_email_error"></div>
-    </fieldset>
     <div class="stb_form_policy">
-     <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
+     <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">이메일 주소 수집·이용</button><span>에 동의합니다</span></label>
+     <p class="why">목적: 지원사업 알림 메일 발송 · 보관: 구독 해지 시 즉시 삭제 · 문의: panronote@gmail.com</p>
      <div class="stb_form_msg_error" id="stb_policy_error"></div>
      <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal">
       <div class="stb_form_modal_body">
        <h1 class="stb_form_modal_title">개인정보 수집 및 이용</h1>
-       <div class="stb_form_modal_text">뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</div>
+       <div class="stb_form_modal_text">수집 항목: 이메일 주소<br>이용 목적: 판로노트 지원사업 마감 알림과 새 공고 정리 메일 발송(다른 목적으로 쓰지 않아요)<br>보관 기간: 서비스가 끝나거나 구독을 해지하면 즉시 파기<br>문의: panronote@gmail.com</div>
        <div class="stb_form_modal_btn"><button id="stb_form_modal_close" class="stb_form_modal_close_btn" data-modal="stb_form_policy_modal" type="button">닫기</button></div>
       </div>
       <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div>
      </div>
     </div>
+     <button type="submit" class="stb_form_submit_button " id="stb_form_submit_button">무료로 알림 받기</button>
+    </fieldset>
     <div class="stb_form_result" id="stb_form_result"></div>
    </form>
    </div>
-   <p class="note" style="margin:12px 0 0">신청하면 확인 메일이 가요. 메일의 버튼을 눌러야 알림이 시작돼요. 확인 메일에서 2027 상반기 판로 지원사업 캘린더 PDF도 받으실 수 있어요.</p>
+   <p class="note" style="margin:12px 0 0">신청 뒤 메일함에서 확인 버튼을 한 번 눌러 주세요. 확인 메일이 안 보이면 스팸함도 봐 주세요.</p>
   </div>
+  <p class="aft">메일은 3일 뒤 마감하는 사업이 있는 날에만 마감 알림 1통, 새 공고 정리는 2주에 한 번 월요일 아침에 가요. 언제든 메일 아래 수신 거부로 끊을 수 있어요.</p>
+  <p class="note" style="margin:10px 0 0">사업마다 신청 자격(지역·업력·나이)이 달라요. 판로노트가 셀러가 신청할 만한 사업을 골라 모든 구독자에게 같은 메일을 보내고, 메일에 자격과 마감을 함께 적어요. 신청 전에는 공고 원문을 꼭 확인해 주세요.</p>
  </section>
  <section>
-  <h2>이런 메일이 가요</h2>
+  <h2>12월 24일에 보낸 메일 예시</h2>
   <div class="mail">
    <b class="s">[판로노트 D-3] 판판셀러 12월 27일(일) 밤 11시 59분 신청 마감</b>
    <p>2026 판판셀러 (온라인쇼핑몰 통합관리시스템)</p>
@@ -111,18 +120,10 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    </ul>
    <p style="margin:0">신청 링크와 문의 전화도 함께 넣어 드려요.</p>
   </div>
-  <p class="note" style="margin:10px 0 0">2026년 12월 24일에 실제로 보낸 메일을 줄인 예시예요.</p>
- </section>
- <section>
-  <h2>얼마나 자주 오나요</h2>
-  <ul>
-   <li>마감 알림: 3일 뒤 마감하는 사업이 있는 날에만, 하루 1통까지</li>
-   <li>새 공고 정리: 2주에 한 번 월요일 오전 7시</li>
-  </ul>
-  <p class="note" style="margin:12px 0 0">조건별 맞춤 알림은 아니고, 판로노트가 고른 사업을 모든 분께 똑같이 보내요. 신청 전에는 공고 원문을 꼭 확인해 주세요.</p>
+  <p class="note" style="margin:10px 0 0">2026년 12월 24일에 실제로 보낸 메일을 줄였어요. 이 사업은 12월 27일에 마감돼요.</p>
  </section>
 </main>
-<footer class="in">판로노트 · <a href="https://panronote-coder.github.io/">지금 접수 중인 지원사업 보기</a><br>이 페이지는 방문 통계를 위해 Google 애널리틱스를 사용해요.</footer>
+<footer class="in">판로노트 · 문의 panronote@gmail.com · <a href="https://panronote-coder.github.io/">지금 접수 중인 지원사업 보기</a><br>이 페이지는 방문 통계를 위해 Google 애널리틱스를 사용해요.</footer>
 <script>(function(){var f=document.getElementById('stb_subscribe_form');/* Threads에서 온 신청은 스티비 그룹 유입_Threads로 */if(f&&/[?&]utm_source=threads(&|$)/.test(location.search))f.action+='?groupIds=541214';if(f)f.addEventListener('submit',function(){var em=document.getElementById('stb_email'),pc=document.getElementById('stb_policy');if(window.gtag)gtag('event','subscribe_submit',{valid:!!(em&&em.value.indexOf('@')>0&&pc&&pc.checked),page:'alert'});},true);})();</script>
 <script src="https://resource.stibee.com/subscribe/stb_subscribe_form.js"></script>
 <script>/* funnel-events */
