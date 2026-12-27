@@ -177,13 +177,13 @@ footer{padding-block:28px 40px;color:var(--mute);font-size:13.5px}
   <div class="hero">
    <div>
     <h1>12월에 마감하는 온라인 판로 지원사업</h1>
-    <p class="lead">스마트스토어·쿠팡에서 파는 소상공인이 지금 신청할 수 있는 판로 지원 9건과 고정비 바우처 1건을 마감 순으로 모았습니다. 판판대로·기업마당 공고 원문으로 확인한 내용만 적었습니다. 2026년 12월 26일 갱신.</p>
+    <p class="lead">스마트스토어·쿠팡에서 파는 소상공인이 지금 신청할 수 있는 <span data-until="2026-12-31T18:00:00+09:00">고정비 바우처와 </span>판로 지원 사업을 마감 순으로 모았습니다. 판판대로·기업마당 공고 원문으로 확인한 내용만 적었습니다. 2026년 12월 26일 갱신.</p>
    </div>
    <div class="next"><span>가장 빠른 마감</span><b class="num" id="nd">D-4</b><p id="nn">판판셀러 온라인쇼핑몰 통합관리시스템 · 12월 27일</p></div>
   </div>
   <div class="figs">
    <div><b class="num" id="f1">10건</b><span>지금 접수 중</span></div>
-   <div><b class="num">25만원</b><span>경영안정 바우처 1개사 한도</span></div>
+   <div data-until="2026-12-31T18:00:00+09:00"><b class="num">25만원</b><span>경영안정 바우처 1개사 한도</span></div>
    <div><b class="num" id="f3">12/27</b><span>첫 마감일</span></div>
   </div>
   <div class="calw">
@@ -310,7 +310,7 @@ const items=[
  {n:"충남 공산품 온라인 판로지원 (농사랑 입점)",o:"충남경제진흥원",end:"",scope:"지역",who:"충남에 본사나 공장이 있는 중소제조기업(소상공인 포함), 통신판매업 신고 필수. 단순 유통·도소매, 무점포 사업자(주소가 아파트·주택·주거용 오피스텔), 간이과세자 등 세금계산서 발행 불가 업체, 지방세 체납 업체는 제외",what:"충남 온라인쇼핑몰 '농사랑' 입점, 상품 등록·판매(결제 대행 수수료 5%), 기획전·판매촉진, 고객응대(CS) 관리",how:"농사랑 파트너스(partners.nongsarang.co.kr) 온라인 접수",tip:"직접 만드는 제조 셀러만 해당합니다. 상시 접수입니다. 문의 041-404-1376 (충남경제진흥원 내수판로팀).",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121593",sn:"기업마당 원문",rg:"충남",tp:["판매·입점","마케팅·광고"],wh:["소상공인","중소기업"]},
  {n:"안산시 온라인마케팅 지원 (안산e스토어 입점)",o:"경기테크노파크 · 안산시",end:"2026-12-31",scope:"지역",who:"안산시 소재 중소기업·소상공인 중 스마트스토어나 홈페이지를 운영하며 직접 개발·제조하거나 OEM 생산하는 기업 (단순 유통·수입 상품 판매 기업 제외)",what:"안산e스토어 입점과 네이버 스마트스토어 연동, 플레이스 등록, 할인 쿠폰(신규 입점 50개 기업, 기업별 최대 10만원)과 광고비, 온라인마케팅 교육",how:"구글폼 온라인 접수 (링크는 공고 원문), 공고문상 2026년 12월 31일까지. 할인 쿠폰은 예산 소진 시 마감",tip:"이미 스마트스토어를 운영 중인 안산 제조 셀러에게 맞습니다. 기업마당에는 상시 접수로 나오지만 공고문 접수 기간은 12월 31일까지입니다. 할인 쿠폰은 따로 신청합니다. 문의 031-500-3017 (경기테크노파크 기술사업화팀).",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125061",sn:"기업마당 원문",rg:"경기",tp:["판매·입점","마케팅·광고","교육·컨설팅"],wh:["소상공인","중소기업"]},
  {n:"조선일보 연계 중소기업 홍보·판매 지원",o:"한국중소벤처기업유통원",end:"2026-12-31",scope:"전국",who:"온라인으로 판매할 수 있는 상품을 가진 중소기업·소상공인",what:"조선일보 제품 홍보 온라인 보도 1회(무료)와 조선몰 제품 판매 지원 (조선몰 MD가 상품기술서로 평가, 선정되면 조선일보 담당자가 연락)",how:"판판대로(fanfandaero.kr) 온라인 접수, 12월 31일 23시 59분 마감. 중소기업확인서(유효기간 내)와 상품기술서(제품 링크 필수, 판판대로 양식) 제출",tip:"자부담금은 없고, 조선몰에서 판매되면 판매 수수료(제품별 상이)가 붙습니다. 선정 수는 공고에 없습니다. 상품기술서에 제품 링크를 꼭 넣어야 합니다. 문의 유통원 홍보팀 02-6678-9154.",src:"https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202409010000&sprtBizTrgtYn=Y&groupNo=",sn:"판판대로 공고",rg:"전국",tp:["마케팅·광고","판매·입점"],wh:["소상공인","중소기업"]},
- {n:"소상공인 경영안정 바우처 (고정비 지원)",o:"중소벤처기업부 · 소상공인시장진흥공단",end:"2026-12-31",scope:"전국",who:"2025년 매출이 0원 초과 1억 400만원 미만이고, 2025년 12월 31일 이전에 개업해 지금 영업 중인 소상공인 (2025년 개업자는 월평균 매출 × 12개월로 계산). 유흥업·담배 중개업·사행성업·가상자산업 등 정책자금 융자 제외 업종은 불가. 사업체가 여러 곳이면 1곳만, 공동대표는 주대표 1인만 신청",what:"1개사당 25만원 한도 카드 바우처(현금 아님). 전기·가스·수도요금, 4대 보험료, 차량 연료비, 전통시장 화재공제료에 쓸 수 있고 2027년 2월 26일이 지나면 남은 금액은 회수",how:"소상공인24 또는 소상공인경영안정바우처.kr 온라인 접수, 12월 31일 18시 마감. 예산 소진 시 조기 마감될 수 있음",tip:"판로 사업이 아니라 고정비를 덜어 주는 지원입니다. 12월 15일 기준으로 예산의 96.4%가 이미 쓰였습니다(중소벤처기업부 설명, 뉴스1 보도). 그 뒤 남은 예산은 확인하지 못했으니 신청 전에 전용 콜센터 1533-0600으로 접수 중인지 확인하세요. 매출은 국세청 신고 자료로 확인해 실물 서류를 따로 내지 않습니다(면세사업자는 증빙을 낼 수 있음). 한번 등록한 카드는 바꿀 수 없으니 카드사를 신중히 고르세요.",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",sn:"기업마당 원문",rg:"전국",tp:["고정비 지원"],wh:["소상공인"]},
+ {n:"소상공인 경영안정 바우처 (고정비 지원)",o:"중소벤처기업부 · 소상공인시장진흥공단",end:"2026-12-31",endAt:"2026-12-31T18:00:00+09:00",scope:"전국",who:"2025년 매출이 0원 초과 1억 400만원 미만이고, 2025년 12월 31일 이전에 개업해 지금 영업 중인 소상공인 (2025년 개업자는 월평균 매출 × 12개월로 계산). 유흥업·담배 중개업·사행성업·가상자산업 등 정책자금 융자 제외 업종은 불가. 사업체가 여러 곳이면 1곳만, 공동대표는 주대표 1인만 신청",what:"1개사당 25만원 한도 카드 바우처(현금 아님). 전기·가스·수도요금, 4대 보험료, 차량 연료비, 전통시장 화재공제료에 쓸 수 있고 2027년 2월 26일이 지나면 남은 금액은 회수",how:"소상공인24 또는 소상공인경영안정바우처.kr 온라인 접수, 12월 31일 18시 마감. 예산 소진 시 조기 마감, 접수 여부 확인 필요",tip:"판로 사업이 아니라 고정비를 덜어 주는 지원입니다. 12월 15일 기준으로 예산의 96.4%가 이미 쓰였습니다(중소벤처기업부 설명, 뉴스1 보도). 그 뒤 남은 예산은 확인하지 못했으니 신청 전에 전용 콜센터 1533-0600으로 접수 중인지 확인하세요. 매출은 국세청 신고 자료로 확인해 실물 서류를 따로 내지 않습니다(면세사업자는 증빙을 낼 수 있음). 한번 등록한 카드는 바꿀 수 없으니 카드사를 신중히 고르세요.",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128398",sn:"기업마당 원문",rg:"전국",tp:["고정비 지원"],wh:["소상공인"]},
  {n:"[인천] 중국 선양시 온·오프라인 입점 지원사업",o:"인천광역시 · 인천상공회의소",end:"2026-12-31",scope:"지역",who:"인천에 본사나 공장을 둔 중소제조업체 (식품·화장품·생활용품 등 소비재, 전년도 수출 2,000만불 이하)",what:"중국 주요 온라인 플랫폼 입점·판매대행, 틱톡·콰이쇼우 현지 마케팅, 선양시 홍보관 입점 샘플 물류비(20만원 내), 위생허가 등 인증·법률 컨설팅",how:"비즈오케이(bizok.incheon.go.kr) 온라인 접수. 공고문은 연중 수시 모집, 50개사 내외 (기업마당 표시 12월 31일까지)",tip:"50개사가 차면 일찍 마감될 수 있습니다. 중국 수출을 처음 준비하는 인천 제조 셀러에게 맞습니다. 수출 실적이 아니라 전년도 수출액 2,000만불 이하 조건만 보니 규모가 작아도 신청할 수 있습니다. 문의 인천상공회의소 국제통상실 032-810-2834.",src:"https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128282",sn:"기업마당 원문",rg:"인천",tp:["판매·입점","마케팅·광고"],wh:["소상공인","중소기업"]}
 ];
 /* 공고별 접수처 바로가기와 취급 상품 구분 (이름으로 연결) */
@@ -328,22 +328,29 @@ const extra={
 };
 items.forEach(i=>{const m=extra[i.n];i.pr=m?m.pr:[];i.ap=m?m.ap:[]});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+/* 날짜는 보는 사람의 시간대와 상관없이 한국 시간으로 셈. 마감 시각이 따로 있는 공고(endAt)는 그 시각이 되면 내림 */
+let today;const setToday=()=>{const k=new Date(Date.now()+9*36e5);today=new Date(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate())};setToday();
 const dOf=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const left=s=>Math.round((dOf(s)-today)/864e5);
-const open=items.filter(i=>!i.end||left(i.end)>=0);
-const sorted=open.slice().sort((a,b)=>(a.end||"9999").localeCompare(b.end||"9999"));
+const isOpen=i=>(!i.endAt||Date.now()<Date.parse(i.endAt))&&(!i.end||left(i.end)>=0);
+let open,sorted;
+const paint=()=>{
+open=items.filter(isOpen);
+sorted=open.slice().sort((a,b)=>(a.end||"9999").localeCompare(b.end||"9999"));
+document.querySelectorAll("[data-until]").forEach(e=>{e.hidden=Date.now()>=Date.parse(e.dataset.until)});
 document.getElementById("f1").textContent=open.length+"건";
 const first=sorted.find(i=>i.end);
-if(first){const [,m,d]=first.end.split("-");const L=left(first.end);document.getElementById("f3").textContent=Number(m)+"/"+Number(d);document.getElementById("nd").textContent=L===0?"오늘":"D-"+L;document.getElementById("nn").textContent=first.n+" · "+Number(m)+"월 "+Number(d)+"일"}
+if(first){const [,m,d]=first.end.split("-");const L=left(first.end);document.getElementById("f3").textContent=Number(m)+"/"+Number(d);document.getElementById("nd").textContent=L===0?"오늘":"D-"+L;document.getElementById("nn").textContent=first.n+" · "+Number(m)+"월 "+Number(d)+"일"}else{document.getElementById("f3").textContent="상시";document.getElementById("nd").textContent="상시";document.getElementById("nn").textContent="마감일이 정해진 공고는 모두 끝났습니다"}
 const dls={};open.forEach(i=>{if(i.end){const [y,m,d]=i.end.split("-").map(Number);if(y===Y&&m===M)dls[d]=(dls[d]||0)+1}});
 const isNowMonth=today.getFullYear()===Y&&today.getMonth()+1===M;
 let cal="";for(let d=1;d<=31;d++){let c="d";if(dls[d])c+=" dl";else if(isNowMonth&&d===today.getDate())c+=" today";else if(isNowMonth&&d<today.getDate())c+=" past";cal+='<div class="'+c+'" title="12월 '+d+'일'+(dls[d]?' 마감 '+dls[d]+'건':'')+'"><em>'+(dls[d]||(isNowMonth&&d===today.getDate())?d:'')+'</em></div>'}
 document.getElementById("cal").innerHTML=cal;
 const dlDays=Object.keys(dls).map(Number).sort((a,b)=>a-b);
 const legdl=document.getElementById("legdl");
-if(legdl)legdl.textContent="마감일 ("+dlDays.map(d=>d+"일 "+dls[d]+"건").join(", ")+")";
-const card=i=>{let dt,dd;if(i.end){const [,m,d]=i.end.split("-");const L=left(i.end);dt='<small>'+Number(m)+'월</small><b class="num">'+Number(d)+'</b>';dd='<span class="dd num">'+(L===0?"오늘 마감":"D-"+L)+'</span>'}else{dt='<small>마감</small><b class="ev">상시</b>';dd='<span class="dd soft">예산 소진 시</span>'}
+if(legdl)legdl.textContent=dlDays.length?"마감일 ("+dlDays.map(d=>d+"일 "+dls[d]+"건").join(", ")+")":"남은 마감일 없음";
+};
+paint();
+const card=i=>{let dt,dd;if(i.end){const [,m,d]=i.end.split("-");const L=left(i.end);dt='<small>'+Number(m)+'월</small><b class="num">'+Number(d)+'</b>';dd='<span class="dd num">'+(L===0?(i.endAt?"오늘 "+i.endAt.slice(11,13)+"시 마감":"오늘 마감"):"D-"+L)+'</span>'}else{dt='<small>마감</small><b class="ev">상시</b>';dd='<span class="dd soft">예산 소진 시</span>'}
 const act=i.ap&&i.ap.length?'<div class="acts">'+i.ap.map((a,k)=>'<a class="'+(k?"":"pri")+'" href="'+esc(a.u)+'" target="_blank" rel="noopener">'+esc(a.t)+'<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>').join('')+'</div>':'';
 return '<article class="it"><div class="date">'+dt+dd+'</div><div><h3>'+esc(i.n)+'</h3><p class="org">'+esc(i.o)+' · '+esc(i.scope==="전국"?"전국 대상":"지역 한정")+'</p><div class="tags">'+[i.rg].concat(i.tp).map(t=>'<i>'+esc(t)+'</i>').join('')+'</div><dl><dt>대상</dt><dd>'+esc(i.who)+'</dd><dt>지원 내용</dt><dd>'+esc(i.what)+'</dd><dt>신청</dt><dd>'+esc(i.how)+'</dd></dl><p class="tip"><strong>신청 팁</strong>'+esc(i.tip)+'</p>'+act+'<p class="src">출처 <a href="'+esc(i.src)+'" target="_blank" rel="noopener">'+esc(i.sn)+'</a></p></div></article>'};
 const list=document.getElementById("list");
@@ -398,6 +405,9 @@ $("drun").addEventListener("click",()=>{
 });
 syncDiag();
 run();
+/* 페이지를 오래 열어 둔 경우: 1분마다 다시 셈해서 마감된 공고가 있거나 날짜가 바뀌면 다시 그림 */
+const recheck=()=>{const t=+today,n=open.length;setToday();if(+today!==t||items.filter(isOpen).length!==n){paint();run()}};
+setInterval(recheck,6e4);document.addEventListener("visibilitychange",()=>{if(!document.hidden)recheck()});
 }
 </script>
 <script>(function(){function g(n,p){if(window.gtag)gtag('event',n,p||{});}
