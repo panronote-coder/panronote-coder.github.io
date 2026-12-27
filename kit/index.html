@@ -53,6 +53,16 @@ li{margin:6px 0}
 .optin input{width:18px;height:18px;margin-top:2px;flex:none}
 footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 </style>
+<style>/* 어두운 화면에서도 읽히게: 스티비 서식의 고정 글자색(#333)을 덮는다 */
+#stb_subscribe{border:0;padding:0;margin:0;background:none;width:auto;max-width:none}
+#stb_subscribe .stb_form,#stb_subscribe .stb_form_result{color:var(--ink)}
+#stb_subscribe .stb_form_set_label,#stb_subscribe .stb_form_policy,#stb_subscribe .stb_form_policy>label,#stb_subscribe .stb_form_policy>label *,#stb_subscribe .stb_form_policy>p{color:var(--mute)}
+#stb_subscribe .stb_form_set_label .stb_asterisk,#stb_subscribe .stb_form_msg_error{color:light-dark(#c2361a,#ff9d85)}
+#stb_subscribe .optin,#stb_subscribe .optin *,#stb_subscribe .note{color:var(--mute)}
+#stb_subscribe .stb_form_set_input{background:#fff!important;color:#222!important}
+#stb_subscribe .stb_form_modal_body,#stb_subscribe .stb_form_modal_body *{color:#333}
+#stb_subscribe .stb_form_policy input{accent-color:var(--teal)}
+</style>
 </head>
 <body>
 <header class="top">
@@ -73,11 +83,10 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
     <form action="https://stibee.com/api/v1.0/lists/uf5PLduzrrE5KwcBh2SWPO92WQQIUA==/public/subscribers" method="POST" target="_blank" accept-charset="utf-8" class="stb_form" name="stb_subscribe_form" id="stb_subscribe_form" data-lang="" novalidate>
      <fieldset class="stb_form_set">
       <label for="stb_email" class="stb_form_set_label">이메일 주소<span class="stb_asterisk">*</span></label>
-      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"><button type="submit" class="stb_form_submit_button" id="stb_form_submit_button">출시 알림 받기</button></div>
+      <div class="row"><input type="email" class="stb_form_set_input" id="stb_email" name="email" required="required" placeholder="name@example.com" autocomplete="email"></div>
       <div class="stb_form_msg_error" id="stb_email_error"></div>
-     </fieldset>
      <div class="stb_form_policy">
-      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> 출시 알림을 위한 <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button>에 동의합니다.</label>
+      <label><input type="checkbox" id="stb_policy" value="stb_policy_true"> <span>[필수]</span> 출시 알림을 위한 <button id="stb_form_modal_open" data-modal="stb_form_policy_modal" class="stb_form_modal_open_btn" type="button">개인정보 수집 및 이용</button><span>에 동의합니다.</span></label>
       <div class="stb_form_msg_error" id="stb_policy_error"></div>
       <div class="stb_form_modal stb_form_policy_text blind" id="stb_form_policy_modal">
        <div class="stb_form_modal_body">
@@ -88,6 +97,8 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
        <div class="stb_form_modal_bg" id="stb_form_modal_bg"></div>
       </div>
      </div>
+      <button type="submit" class="stb_form_submit_button" style="width:100%;min-height:50px;margin-top:12px" id="stb_form_submit_button">출시 알림 받기</button>
+     </fieldset>
      <div class="stb_form_result" id="stb_form_result"></div>
     </form>
     <label class="optin"><input type="checkbox" id="pn_newsletter"> <span>[선택]</span> 판로노트 뉴스레터도 받을게요(2주에 한 번 월요일 지원사업 정리, 마감 3일 전 알림, 2027 캘린더 PDF). 이메일 주소를 뉴스레터 발송에만 쓰고, 해지하면 즉시 파기해요. 동의하지 않아도 출시 알림은 받을 수 있어요.</label>

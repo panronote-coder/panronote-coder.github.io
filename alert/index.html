@@ -64,6 +64,16 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
 .why{margin:2px 0 14px;font-size:13px}
 #stb_subscribe .stb_form_submit_button{width:100%;min-height:50px}
 </style>
+<style>/* 어두운 화면에서도 읽히게: 스티비 서식의 고정 글자색(#333)을 덮는다 */
+#stb_subscribe{border:0;padding:0;margin:0;background:none;width:auto;max-width:none}
+#stb_subscribe .stb_form,#stb_subscribe .stb_form_result{color:var(--ink)}
+#stb_subscribe .stb_form_set_label,#stb_subscribe .stb_form_policy,#stb_subscribe .stb_form_policy>label,#stb_subscribe .stb_form_policy>label *,#stb_subscribe .stb_form_policy>p{color:var(--mute)}
+#stb_subscribe .stb_form_set_label .stb_asterisk,#stb_subscribe .stb_form_msg_error{color:light-dark(#c2361a,#ff9d85)}
+#stb_subscribe .optin,#stb_subscribe .optin *,#stb_subscribe .note{color:var(--mute)}
+#stb_subscribe .stb_form_set_input{background:#fff!important;color:#222!important}
+#stb_subscribe .stb_form_modal_body,#stb_subscribe .stb_form_modal_body *{color:#333}
+#stb_subscribe .stb_form_policy input{accent-color:var(--teal)}
+</style>
 </head>
 <body>
 <header class="top">
