@@ -36,6 +36,7 @@ ol,ul{padding-left:1.2em;margin:0}
 li{margin:6px 0}
 .box{background:var(--soft);border-radius:14px;padding:22px}
 .note{font-size:14px;color:var(--mute)}
+.pv{margin:20px 0 0}.pv img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.pv figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
 #stb_subscribe{font:inherit;color:inherit}
 #stb_subscribe .stb_form{margin:0;padding:0;background:none;border:0;max-width:none;width:auto;box-shadow:none}
 #stb_subscribe fieldset{border:0;margin:0;padding:0}
@@ -107,6 +108,7 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    <p class="note" style="margin:12px 0 0">신청하면 확인 메일이 가요. 메일의 버튼을 눌러야 신청이 완료돼요(뉴스레터를 함께 고르셨다면 확인 메일이 하나 더 가요). 지금은 결제나 구매가 없어요.</p>
   </div>
  </section>
+ <div data-kit-slot="kit"></div>
  <section>
   <h2>키트에 들어갈 것</h2>
   <ol>
@@ -114,7 +116,9 @@ footer{padding:28px 0 48px;font-size:13.5px;color:var(--mute)}
    <li><b>지원금·정산 관리 엑셀</b>: 사업을 고르면 남은 한도와 내가 낼 돈 계산, 마감 7일 전 표시, 월별 순이익, 서류 만료일 관리</li>
    <li><b>신청 전 체크리스트 (PDF)</b>: 자격·준비·자부담·제출 20개 항목</li>
   </ol>
-  <p class="note">2026년 12월 공고 기준으로 만들었고, 구성과 가격은 출시 때 확정돼요(1만 원 이하 예정, 변동될 수 있어요). 출시 때 차례와 견본 1쪽을 미리 보실 수 있게 할게요.</p>
+  <p class="note">2026년 12월 공고 기준으로 만들었어요. 기준이 된 6차 접수는 12월 23일에 끝났고, 다음 공고 전에 미리 써 두는 자료예요. 구성과 가격은 출시 때 확정돼요(1만 원 이하 예정, 변동될 수 있어요). 차례와 워크시트 견본 1쪽은 아래에서 미리 보실 수 있어요.</p>
+  <figure class="pv"><img src="/assets/kit/toc.jpg" alt="신청 키트 Word 문서의 차례 8개 항목" loading="lazy" width="860" height="1014"><figcaption>차례</figcaption></figure>
+  <figure class="pv"><img src="/assets/kit/worksheet.jpg" alt="신청서 입력칸 워크시트 1쪽: 쓰는 법, 가상 예시, 내 초안 칸" loading="lazy" width="860" height="1223"><figcaption>입력칸 워크시트 1쪽(예시는 가상의 가게)</figcaption></figure>
  </section>
  <section>
   <h2>이런 분께 맞아요</h2>
@@ -146,5 +150,6 @@ if(ok&&nl&&nl.checked){var r=document.getElementById('stb_form_result');fetch('h
  if('kit'==='check'){document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',st)});var q=document.getElementById('sido');if(q)q.addEventListener('change',st);}
 })();
 </script>
+<script src="/assets/kit-contest.js" defer></script>
 </body>
 </html>
