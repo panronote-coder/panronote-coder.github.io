@@ -1,36 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>판로노트 블로그</title><link>https://panronote-coder.github.io/blog/</link><description>소상공인 온라인 판로 지원사업 정리</description><language>ko</language>
-<item><title>상시 접수 지원사업, 지금도 신청되는지 확인하는 법</title><link>https://panronote-coder.github.io/blog/2026-12-28-always-open-check/</link><guid isPermaLink="true">https://panronote-coder.github.io/blog/2026-12-28-always-open-check/</guid><pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate><description><![CDATA[<p>상품 사진을 고르고 입점 신청서를 쓰기 전에, 오늘도 신청을 받는지부터 확인해 보세요. 기업마당에 ‘상시 접수’라고 표시된 지원사업에도 첨부 공고문을 열어 보면 접수 마감일이 적혀 있는 경우가 있습니다.</p>
-<p>판로노트 운영자로서 쇼핑몰 입점 공고를 정리하다 보니, 같은 ‘상시 접수’ 표시 아래에도 연말에 접수가 끝나는 사업과 달마다 신청을 모아 심사하는 사업이 있었습니다. 입점 신청은 받아도 할인쿠폰은 먼저 동날 수 있는 공고도 있었고요.</p>
-<h2>상시 접수 지원사업, 어디부터 확인할까요?</h2>
-<p>기업마당 상세 페이지에서 <b>첨부 공고문을 열고 ‘접수 기간’과 ‘신청 기간’을 먼저 찾으세요.</b> 문서 검색창에 ‘접수’와 ‘신청’을 번갈아 넣으면 띄어쓰기가 달라도 찾기 쉽습니다.</p>
-<p>안산e스토어 입점은 기업마당에 ‘상시 접수’로 표시돼 있습니다. 그런데 첨부 공고문에 적힌 접수 기한은 <b>2026년 12월 31일까지</b>입니다. 이 공고를 저장해 뒀다가 해가 바뀐 뒤 꺼내 본다면 새 공고가 올라왔는지 확인해야 합니다.</p>
-<p>끝나는 날이 없다면 ‘소진’, ‘선착순’, ‘모집 완료’를 차례로 검색해 보세요. 날짜 대신 접수를 끝내는 조건이 적혀 있을 수 있습니다.</p>
-<figure><img src="https://panronote-coder.github.io/blog/2026-12-28-always-open-check/1.png" alt="‘상시 접수’나 ‘상시 모집’으로 안내된 다섯 공고의 공고문 내용" loading="lazy" width="1280" height="900"><figcaption>‘상시 접수’나 ‘상시 모집’으로 안내된 다섯 공고의 공고문 내용</figcaption></figure>
-<h2>‘수시 모집’이면 이번 기획전에도 참여할 수 있나요?</h2>
-<p>기획전 운영 기간과 참여 업체 선정 일정을 함께 봐야 합니다. 신청서를 오늘 제출해도 선정 결과는 다음 달에 나올 수 있습니다.</p>
-<p>광주 중소기업 온라인몰 입점 지원 공고문에는 ‘수시 모집’이라고 적혀 있습니다. 같은 문서에서 기획전 운영 기간을 찾아보면 2026년 5~12월입니다. 12월에 이 공고를 봤다면 담당자에게 “지금 입점을 신청하면 올해 참여할 수 있는 기획전이 남아 있나요?”라고 물어보세요.</p>
-<p>인천직구 온라인 상설관은 신청 기간이 2026년 5~12월이고, 달마다 신청을 받아 다음 달에 선정 결과를 알립니다. 판매 일정에 맞춰 입점을 준비한다면 달력에 결과가 나오는 달도 함께 표시해 두세요.</p>
-<h2>‘예산 소진 시까지’는 무슨 뜻인가요?</h2>
-<p>배정된 예산을 다 쓰면 공고에 적힌 기간이 남아 있어도 해당 지원이 끝날 수 있다는 뜻입니다. <b>입점과 판촉 혜택에 각각 어떤 조건이 붙는지</b> 살펴보세요.</p>
-<p>누리성남 입점 공고문에는 ‘연중 상시 모집’과 ‘예산 소진 시 마감’이 함께 적혀 있습니다. 지원 내용을 나눠 보면 차이가 분명합니다.</p>
+<item><title>상시 접수 지원사업, 지금도 신청되는지 확인하는 법</title><link>https://panronote-coder.github.io/blog/2026-12-28-always-open-check/</link><guid isPermaLink="true">https://panronote-coder.github.io/blog/2026-12-28-always-open-check/</guid><pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate><description><![CDATA[<p><b>상시 접수 지원사업</b>의 '상시 접수'는 마감일 칸이 비어 있다는 뜻일 뿐, 언제나 신청된다는 약속이 아닙니다. 판로노트를 운영하며 '상시'로 안내된 다섯 건의 첨부 공고문을 열어 보니, 세 건은 기간이 2026년 12월로 끝나게 적혀 있었습니다.</p>
+<p><b>기준은 기업마당 표시가 아니라 첨부 공고문의 접수 기간입니다.</b> 신청서를 쓰기 전에 공고문부터 여세요.</p>
+<h2>왜 상시 접수인데 끝나는 날이 있나요?</h2>
+<p>기업마당 표시와 공고문 내용이 다를 수 있기 때문입니다. 두 곳이 다르면 공고문을 따르세요.</p>
 <ul>
-<li><b>입점</b>은 자격을 갖춘 기업이라면 모두 가능합니다.</li>
-<li><b>할인쿠폰</b>은 신규 입점 기업 중 선착순 50개 기업에 최대 20만 원까지 지원합니다.</li>
+<li><b>안산e스토어 입점</b>: 표시는 상시 접수, 공고문은 <span class="hot"><b>2026년 12월 31일까지</b></span></li>
+<li><b>광주 온라인몰 입점</b>: 공고문은 수시 모집, 기획전 운영은 2026년 5~12월</li>
+<li><b>인천직구 상설관</b>: 표시는 상시 접수, 공고문 신청 기간은 2026년 5~12월</li>
 </ul>
-<p>쿠폰을 염두에 두고 신청한다면 “지금도 입점할 수 있나요?”에 이어 “신규 입점 기업 할인쿠폰도 아직 신청할 수 있나요?”까지 물어봐야 합니다.</p>
+<figure><img src="https://panronote-coder.github.io/blog/2026-12-28-always-open-check/1.png" alt="‘상시 접수’나 ‘상시 모집’으로 안내된 다섯 공고의 공고문 내용" loading="lazy" width="1280" height="900"><figcaption>‘상시 접수’나 ‘상시 모집’으로 안내된 다섯 공고의 공고문 내용</figcaption></figure>
+<h2>공고문에서 무엇을 찾아야 하나요?</h2>
+<p><b>'기간', '소진', '선착순' 세 낱말이면 됩니다.</b> 기업마당 상세 페이지 아래의 첨부 공고문을 열고 문서 검색창에 차례로 넣으세요. 기간에는 신청 기간과 사업 기간이 따로 있으니 둘 다 봅니다. 신청 기간이 비어 있어도 사업 기간이 끝났다면 받지 않을 수 있습니다.</p>
+<h2>'예산 소진 시까지'는 무슨 뜻인가요?</h2>
+<p><b>배정된 돈을 다 쓰면 기간이 남아도 끝난다는 뜻입니다.</b> 누리성남 공고문에는 '연중 상시 모집'과 '예산 소진 시 마감'이 함께 적혀 있습니다. 입점은 자격이 되면 모두 되지만, 할인쿠폰은 신규 입점 50개 기업에 최대 20만원까지 선착순입니다.</p>
 <figure><img src="https://panronote-coder.github.io/blog/2026-12-28-always-open-check/2.png" alt="누리성남에서 입점과 할인쿠폰의 조건이 다른 점" loading="lazy" width="1280" height="900"><figcaption>누리성남에서 입점과 할인쿠폰의 조건이 다른 점</figcaption></figure>
+<h2>정말 끝나는 날이 없는 곳도 있나요?</h2>
+<p><b>있습니다.</b> 김해온몰은 공고문에도 '상시 모집'이고 종료일이 없습니다. 입점 수수료는 없고 판매수수료가 5.5%(부가세 포함)입니다. 김해시 사업자만 신청할 수 있습니다.</p>
+<h2>전화로는 무엇을 물어보면 되나요?</h2>
+<p><b>공고문의 문의처에 사업 이름을 말하고 세 가지만 물어보세요.</b></p>
+<ul>
+<li>오늘 신청서를 내면 받아 주시나요?</li>
+<li>선정 결과는 언제 나오나요?</li>
+<li>할인쿠폰 같은 혜택의 예산이 아직 남아 있나요?</li>
+</ul>
 <h2>자주 묻는 질문</h2>
-<p><b>Q. 기업마당에 마감일이 남아 있어도 접수가 끝날 수 있나요?</b><br>A. 네. 선착순 모집이라면 마감일 전에 정원이 찰 수 있습니다. 종로구 라이브커머스는 기업마당에 12월 31일까지로 표시됐지만, 공고문에는 선착순 10개소 모집 완료 시까지라고 적혀 있습니다. 사업 기간도 7~10월이라 연말에 봤다면 추가 모집 여부부터 확인하세요.</p>
-<p><b>Q. 공고문에도 끝나는 날이 없으면 바로 신청해도 될까요?</b><br>A. 신청처에서 현재 접수를 받는지 확인한 뒤 판매 비용도 살펴보세요. 김해온몰은 공고문에도 ‘상시 모집’으로 적혀 있고 종료일이 없습니다. 입점 수수료는 없지만 판매 수수료는 부가세 포함 5.5%입니다.</p>
-<p><b>Q. 지원사업 접수 마감 확인은 어떻게 문의하면 빠를까요?</b><br>A. 공고문에 나온 문의처에 사업명과 원하는 혜택을 함께 말하세요. “온라인몰 입점 공고를 보고 연락드렸습니다. 오늘 신청서를 보내면 언제 선정 결과를 받을 수 있나요? 이번 기획전에도 참여할 수 있나요?”처럼 물으면 답을 듣고 바로 신청 일정을 잡기 좋습니다.</p>
+<p><b>Q. 마감일이 남았는데 이미 끝난 곳도 있나요?</b><br>A. 있을 수 있습니다. 종로구 라이브커머스는 기업마당에 12월 31일까지로 나오지만 공고문은 선착순 10개소 모집 완료 시까지입니다. 사업 기간도 7~10월이라, 지금 봤다면 추가 모집이 있는지부터 확인하세요.</p>
+<p><b>Q. 수시 모집과 상시 접수는 다른가요?</b><br>A. 이름보다 기간과 심사 방식을 보세요. 인천직구는 달마다 신청을 받아 다음 달에 결과를 알립니다.</p>
+<p><b>Q. 해가 바뀌면 다시 신청할 수 있나요?</b><br>A. 공고문 기간이 12월로 끝났다면 새 공고가 나와야 합니다. 저장해 둔 공고는 1월에 다시 찾아보세요.</p>
 <p>성남·양평·김해의 지역몰 조건과 1월에 마감하는 사업은 <a href="https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/">1월 마감 온라인 판로 지원사업</a>에 정리했습니다.</p>
 <p>지금 접수 중인 사업을 지역·유형별로 보려면 <a href="https://panronote-coder.github.io/">판로노트 지원사업 페이지</a>, 내 조건에 맞는 것만 보려면 <a href="https://panronote-coder.github.io/check/"><b>내 조건으로 1분 확인</b></a>.</p>
 <p><b>마감 3일 전 알림 + 2027 캘린더 PDF 증정</b>: <a href="https://panronote.stibee.com">판로노트 무료 구독</a></p>
 <p>공고 원문: <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125061">안산e스토어</a>, <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127258">광주 온라인몰 입점</a>, <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127442">인천직구 상설관</a>, <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127843">누리성남</a>, <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119572">김해온몰</a>, <a href="https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125511">종로구 라이브커머스</a></p>
 <aside class="kitbox"><b>사업계획서를 혼자 쓰실 계획이라면</b><br>양식·견본·체크리스트를 묶은 셀프 신청 키트를 준비하고 있어요(1만 원 이하 예정, 변동 가능). <a href="https://panronote-coder.github.io/kit/?utm_source=blog&amp;utm_medium=web&amp;utm_campaign=kit_alert&amp;utm_content=2026-12-28-always-open-check"><b>신청 키트 출시 알림 받기 →</b></a></aside><p>출처: 기업마당 공고 페이지와 첨부 공고문 (2026.12.28 확인). 신청 전 공고 원문을 꼭 확인하세요.</p>
 ]]></description></item>
-<item><title>1월 마감 온라인 판로 지원사업, 지금 준비할 4곳</title><link>https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/</link><guid isPermaLink="true">https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/</guid><pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate><description><![CDATA[<p><b>1월 마감 온라인 판로 지원사업</b>은 공고문으로 확인한 것만 네 곳입니다. 진도군 포장재·택배비 지원이 <span class="hot"><b>1월 6일</b></span>, 서울어워드가 <span class="hot"><b>1월 15일 14시</b></span>, KT알파 쇼핑 방송이 <span class="hot"><b>1월 29일 13시</b></span>에 끝납니다. 넷 다 신청할 수 있는 지역이나 기업이 정해져 있으니 대상부터 보세요.</p>
+<item><title>1월 마감 온라인 판로 지원사업, 지금 준비할 4곳</title><link>https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/</link><guid isPermaLink="true">https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/</guid><pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate><description><![CDATA[<p><b>1월 마감 온라인 판로 지원사업</b>은 공고문으로 확인한 것만 네 곳입니다. 진도군 포장재·택배비 지원이 <span class="hot"><b>1월 6일</b></span>, 서울어워드가 <span class="hot"><b>1월 15일 14시</b></span>, KT알파 쇼핑 방송이 <span class="hot"><b>1월 29일 13시</b></span>에 끝납니다. 진도군 두 사업은 온라인이 아니라 방문 접수입니다. 넷 다 신청할 수 있는 지역이나 기업이 정해져 있으니 대상부터 보세요.</p>
 <figure><img src="https://panronote-coder.github.io/blog/2026-12-28-january-deadlines/1.png" alt="1월에 마감하는 온라인 판로 지원사업 네 곳의 마감일과 대상" loading="lazy" width="1280" height="900"><figcaption>1월에 마감하는 온라인 판로 지원사업 네 곳의 마감일과 대상</figcaption></figure>
 <h2>1월 마감 지원사업, 어디가 가장 급한가요?</h2>
 <p><b>진도군 두 사업이 1월 6일로 가장 빠릅니다.</b> 둘 다 온라인이 아니라 읍·면사무소에 직접 가서 내야 합니다. 새해 첫 주가 짧으니 서류는 이번 주에 챙겨 두는 편이 안전합니다.</p>
