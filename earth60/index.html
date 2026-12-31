@@ -55,7 +55,7 @@ function step(g,inp,dt){
   // 소행성
   g.tA-=dt;if(g.tA<=0){g.tA=Math.max(.38,1.75-g.stage*.22-g.st*.009)*(.6+g.r()*.8);const a=g.r()*6.283,px=e.x+Math.cos(a)*1050,py=e.y+Math.sin(a)*1050,lead=2.6+g.r(),qx=e.x+e.vx*lead*.6+(g.r()-.5)*260-px,qy=e.y+e.vy*lead*.6+(g.r()-.5)*260-py,q=Math.hypot(qx,qy),sp=250+g.r()*110+g.stage*14;
     g.ast.push({x:px,y:py,vx:qx/q*sp,vy:qy/q*sp,s:9+g.r()*9,a:g.r()*6,w:g.r()*4-2,life:9})}
-  for(const o of g.ast){let R2=Math.hypot(o.x,o.y);o.vx-=SUN_GM*.5*o.x/R2**3*dt;o.vy-=SUN_GM*.5*o.y/R2**3*dt;
+  for(const o of g.ast){if(g.over)break;let R2=Math.hypot(o.x,o.y);o.vx-=SUN_GM*.5*o.x/R2**3*dt;o.vy-=SUN_GM*.5*o.y/R2**3*dt;
     for(const b of g.bh){const dx=b.x-o.x,dy=b.y-o.y,d=Math.hypot(dx,dy),p=Math.min(1500,b.gm*.8/(d*d));o.vx+=dx/d*p*dt;o.vy+=dy/d*p*dt;if(d<b.rs){o.life=0;g.ev.push({k:'eat',x:o.x,y:o.y})}}
     if(R2<62)o.life=0;o.x+=o.vx*dt;o.y+=o.vy*dt;o.a+=o.w*dt;o.life-=dt;
     for(const m of g.moons)if(o.life>0&&Math.hypot(m.x-o.x,m.y-o.y)<o.s+15){o.life=0;m.hp--;g.ev.push({k:'block',x:o.x,y:o.y});if(m.hp<=0){m.gone=1;g.ev.push({k:'moondead',x:m.x,y:m.y});g.dead.push(13)}}
